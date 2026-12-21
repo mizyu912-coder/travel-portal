@@ -290,7 +290,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-thailand-bangkok-67427/": {
     "ok": false,
-    "fails": 43,
+    "fails": 44,
     "title": "バンコク2泊3日モデルコース完全ガイド！必見の観光からグルメ体験まで | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-21",
@@ -368,7 +368,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-thailand-bangkok-67249/": {
     "ok": false,
-    "fails": 42,
+    "fails": 43,
     "title": "バンコク3泊4日モデルコース｜遺跡巡りからグルメ、ショッピングまで | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-21",
@@ -509,7 +509,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-france-paris-67336/": {
     "ok": false,
-    "fails": 42,
+    "fails": 43,
     "title": "パリ観光モデルコース1日完全ガイド！王道コースやパリの暮らしを体験できるコースもご紹介 | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-21",
@@ -678,7 +678,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/domestic-okinawa-ishigaki-13899/": {
     "ok": false,
-    "fails": 43,
+    "fails": 44,
     "title": "石垣島を2泊3日モデルコースで楽しもう！離島めぐりなどのおすすめ旅行プランをご紹介 | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-21",
@@ -1050,7 +1050,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-hawaii-67251/": {
     "ok": false,
-    "fails": 42,
+    "fails": 43,
     "title": "ハワイ3泊5日のおすすめモデルプラン｜楽しみ方が詰まった旅行6選 | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-21",
@@ -1242,7 +1242,7 @@
   },
   "https://www.hankyu-travel.com/guide/slovenia/": {
     "ok": false,
-    "fails": 4,
+    "fails": 5,
     "title": "スロベニア観光におすすめの名所＆人気のスポットランキング｜阪急交通社",
     "site": "阪急交通社",
     "checkedAt": "2026-12-21",
@@ -1602,7 +1602,7 @@
   },
   "https://www.veltra.com/jp/guide/international/spot-international/80968/": {
     "ok": false,
-    "fails": 52,
+    "fails": 53,
     "title": "スリランカ観光モデルコース｜4日間で巡る歴史と自然、美しい風景を堪能する旅 | VELTRA旅行ガイド",
     "site": "VELTRA旅行ガイド",
     "checkedAt": "2026-12-21",
@@ -1798,7 +1798,7 @@
     "checkedAt": "2026-12-21"
   },
   "https://www.arukikata.co.jp/area/mu/": {
-    "fails": 58,
+    "fails": 59,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-21"
@@ -1846,7 +1846,7 @@
     "checkedAt": "2026-12-21"
   },
   "https://www.arukikata.co.jp/area/pr/": {
-    "fails": 58,
+    "fails": 59,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-21"
@@ -1859,7 +1859,7 @@
     "checkedAt": "2026-12-21"
   },
   "https://www.arukikata.co.jp/area/sm/": {
-    "fails": 58,
+    "fails": 59,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-21"
@@ -1872,7 +1872,7 @@
     "checkedAt": "2026-12-21"
   },
   "https://www.arukikata.co.jp/area/sc/": {
-    "fails": 58,
+    "fails": 59,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-21"
