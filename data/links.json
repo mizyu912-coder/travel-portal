@@ -294,7 +294,7 @@
     "title": "バンコク2泊3日モデルコース完全ガイド！必見の観光からグルメ体験まで | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-24",
-    "error": "HTTP 502"
+    "error": "HTTP 404"
   },
   "https://www.trvlogue.com/ja/bangkok-5-day-itinerary": {
     "fails": 1,
@@ -513,7 +513,7 @@
     "title": "パリ観光モデルコース1日完全ガイド！王道コースやパリの暮らしを体験できるコースもご紹介 | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-24",
-    "error": "HTTP 502"
+    "error": "HTTP 404"
   },
   "https://www.nta.co.jp/media/tripa/articles/Ilnxs": {
     "ok": true,
