@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "source": "auto",
   "countries": {
     "japan": {
@@ -306,14 +306,13 @@
     },
     "croatia": {
       "status": "ok",
-      "listed": true,
+      "listed": false,
       "infection": false,
       "reasons": [
-        "国別ページでは危険情報なし"
+        "危険情報なし"
       ],
-      "hash": "d2bde1c2d31949e9",
-      "maxLevel": 1,
-      "mofaUrl": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_188.html"
+      "hash": null,
+      "maxLevel": 0
     },
     "denmark": {
       "status": "ok",
@@ -1034,14 +1033,13 @@
     },
     "northmacedonia": {
       "status": "ok",
-      "listed": true,
+      "listed": false,
       "infection": false,
       "reasons": [
-        "国別ページでは危険情報なし"
+        "危険情報なし"
       ],
-      "hash": "efcac0d02e47b953",
-      "maxLevel": 1,
-      "mofaUrl": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_205.html"
+      "hash": null,
+      "maxLevel": 0
     },
     "albania": {
       "status": "ok",
@@ -1823,12 +1821,12 @@
       "reasons": [
         "全土または「上記以外の地域」にレベルが出ている"
       ],
-      "hash": "bb12809dd61fafc6",
+      "hash": "22b85b4fa0972aa4",
       "maxLevel": 1,
       "mofaUrl": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_252.html",
       "dangerText": [
         "危険情報",
-        "2025年02月12日",
+        "2026年12月25日",
         "レベル1",
         "十分注意",
         "【危険レベル】",
@@ -1837,11 +1835,11 @@
         "【ポイント】",
         "●拳銃や刃物を使用した強盗や殺人事件等の凶悪犯罪が多発しているため、十分注意してください。",
         "危険情報の詳細はこちら",
-        "現在、感染症危険情報は出ておりません。",
-        "別途、危険情報が出ておりますので、ご確認ください。",
-        "感染症危険情報 地図",
-        "拡大",
-        "縮小"
+        "2025年02月12日",
+        "レベル1",
+        "十分注意",
+        "【危険レベル】",
+        "●全土"
       ]
     },
     "jamaica": {
