@@ -2404,5 +2404,281 @@
       "season": "5〜9月",
       "highlights": "ポジターノ、アマルフィ、ラヴェッロ、カプリ島の青の洞窟"
     }
+  },
+  {
+    "id": "izumo",
+    "name": "出雲・松江",
+    "nameEn": "Izumo & Matsue",
+    "country": "japan",
+    "videoQueries": [
+      "出雲大社 旅行 vlog",
+      "松江 観光"
+    ],
+    "imageQueries": [
+      "Izumo-taisha",
+      "Matsue Castle",
+      "Lake Shinji sunset"
+    ],
+    "basic": {
+      "area": "中国地方（島根県東部）",
+      "access": "東京から飛行機で約1時間30分（出雲縁結び空港）、岡山から特急で約3時間",
+      "stay": "1泊2日〜",
+      "transport": "出雲大社と松江は一畑電車やバスで結ばれている。レンタカーも便利",
+      "season": "通年（10月の神在月が特に人気）",
+      "highlights": "出雲大社、松江城、宍道湖の夕日、足立美術館"
+    }
+  },
+  {
+    "id": "onomichi",
+    "name": "尾道",
+    "nameEn": "Onomichi",
+    "country": "japan",
+    "videoQueries": [
+      "尾道 旅行 vlog",
+      "尾道 観光"
+    ],
+    "imageQueries": [
+      "Onomichi",
+      "Senkoji Onomichi",
+      "Onomichi cat alley"
+    ],
+    "basic": {
+      "area": "中国地方（広島県東部）",
+      "access": "東京から新幹線で約4時間（福山で乗り換え）、広島から約1時間20分",
+      "stay": "日帰り〜1泊2日",
+      "transport": "中心部は歩いて回れる。千光寺へはロープウェイ",
+      "season": "3〜5月（桜）、10〜11月",
+      "highlights": "千光寺、坂道と路地、猫の細道、尾道ラーメン、しまなみ海道の起点"
+    }
+  },
+  {
+    "id": "tateyama",
+    "name": "立山黒部アルペンルート",
+    "nameEn": "Tateyama Kurobe Alpine Route",
+    "country": "japan",
+    "videoQueries": [
+      "立山黒部アルペンルート vlog",
+      "雪の大谷 観光"
+    ],
+    "imageQueries": [
+      "Tateyama Kurobe Alpine Route",
+      "Kurobe Dam",
+      "Murodo Tateyama"
+    ],
+    "basic": {
+      "area": "中部地方（富山県・長野県）",
+      "access": "富山駅から電鉄富山駅経由で立山駅まで約1時間、長野県側は扇沢から入る",
+      "stay": "1泊2日〜（日帰りも可）",
+      "transport": "ケーブルカー・バス・ロープウェイ・電気バスを乗り継ぐ",
+      "season": "4月中旬〜11月（冬は通行止め）",
+      "highlights": "雪の大谷、室堂とみくりが池、黒部ダム、大観峰からの眺め"
+    }
+  },
+  {
+    "id": "shirahama",
+    "name": "南紀白浜",
+    "nameEn": "Nanki-Shirahama",
+    "country": "japan",
+    "videoQueries": [
+      "南紀白浜 旅行 vlog",
+      "白浜 観光"
+    ],
+    "imageQueries": [
+      "Shirarahama Beach",
+      "Engetsu Island",
+      "Sandanbeki"
+    ],
+    "basic": {
+      "area": "近畿地方（和歌山県南部）",
+      "access": "大阪（新大阪）から特急で約2時間30分、東京から飛行機で約1時間15分",
+      "stay": "1泊2日〜",
+      "transport": "路線バスやレンタカー。見どころは海沿いに点在",
+      "season": "7〜8月（海水浴）、通年（温泉）",
+      "highlights": "白良浜、アドベンチャーワールド、円月島、三段壁、崎の湯"
+    }
+  },
+  {
+    "id": "kochi",
+    "name": "高知",
+    "nameEn": "Kochi",
+    "country": "japan",
+    "videoQueries": [
+      "高知 旅行 vlog",
+      "高知 観光"
+    ],
+    "imageQueries": [
+      "Kochi Castle",
+      "Katsurahama",
+      "Hirome Market"
+    ],
+    "basic": {
+      "area": "四国地方（高知県）",
+      "access": "東京から飛行機で約1時間20分、岡山から特急で約2時間30分",
+      "stay": "1泊2日〜",
+      "transport": "市内は路面電車と観光バス「MY遊バス」。郊外はレンタカー",
+      "season": "3〜5月、8月（よさこい祭り）",
+      "highlights": "高知城、ひろめ市場、桂浜、四万十川、仁淀川"
+    }
+  },
+  {
+    "id": "alsace",
+    "name": "アルザス（コルマール・ストラスブール）",
+    "nameEn": "Alsace (Colmar & Strasbourg)",
+    "country": "france",
+    "videoQueries": [
+      "コルマール 旅行 vlog",
+      "ストラスブール 観光"
+    ],
+    "imageQueries": [
+      "Colmar Petite Venise",
+      "Strasbourg Cathedral",
+      "Riquewihr"
+    ],
+    "basic": {
+      "area": "フランス北東部（グラン・テスト地域）",
+      "access": "パリからTGVでストラスブールまで約1時間50分、コルマールまで約2時間30分",
+      "stay": "2泊3日〜",
+      "transport": "ストラスブールとコルマールは列車で約30分。ワイン街道の村へはツアーかレンタカー",
+      "season": "5〜10月、11月下旬〜12月（クリスマスマーケット）",
+      "highlights": "コルマールのプティット・ヴニーズ、ストラスブール大聖堂、プティット・フランス、ワイン街道の村"
+    }
+  },
+  {
+    "id": "nhatrang",
+    "name": "ニャチャン",
+    "nameEn": "Nha Trang",
+    "country": "vietnam",
+    "videoQueries": [
+      "ニャチャン 旅行 vlog",
+      "ニャチャン 観光"
+    ],
+    "imageQueries": [
+      "Nha Trang beach",
+      "Po Nagar Cham Towers",
+      "Nha Trang bay"
+    ],
+    "basic": {
+      "area": "ベトナム中南部（カインホア省）",
+      "access": "カムラン空港から車で約40分。日本からの直行便は運航状況を確認",
+      "stay": "3泊4日〜",
+      "transport": "市内はタクシーや配車アプリ。島へはボート",
+      "season": "1〜8月（乾季）",
+      "highlights": "ニャチャンビーチ、ポーナガル塔、島めぐり、泥温泉"
+    }
+  },
+  {
+    "id": "taichung",
+    "name": "台中",
+    "nameEn": "Taichung",
+    "country": "taiwan",
+    "videoQueries": [
+      "台中 旅行 vlog",
+      "台中 観光"
+    ],
+    "imageQueries": [
+      "Taichung",
+      "National Taichung Theater",
+      "Sun Moon Lake"
+    ],
+    "basic": {
+      "area": "台湾中部",
+      "access": "台北から高速鉄道（新幹線）で約1時間",
+      "stay": "1泊2日〜",
+      "transport": "市内はMRT、バス、タクシー。日月潭へはバスで約1時間30分",
+      "season": "10〜4月",
+      "highlights": "宮原眼科、審計新村、国立台中歌劇院、日月潭"
+    }
+  },
+  {
+    "id": "seattle",
+    "name": "シアトル",
+    "nameEn": "Seattle",
+    "country": "usa",
+    "videoQueries": [
+      "シアトル 旅行 vlog",
+      "シアトル 観光"
+    ],
+    "imageQueries": [
+      "Seattle skyline",
+      "Pike Place Market",
+      "Space Needle"
+    ],
+    "basic": {
+      "area": "アメリカ北西部（ワシントン州）",
+      "access": "日本から直行便で約9時間",
+      "stay": "3泊5日〜",
+      "transport": "市内はライトレール、バス、モノレール",
+      "season": "6〜9月",
+      "highlights": "パイク・プレイス・マーケット、スペース・ニードル、スターバックス1号店、マウント・レーニア"
+    }
+  },
+  {
+    "id": "pattaya",
+    "name": "パタヤ",
+    "nameEn": "Pattaya",
+    "country": "thailand",
+    "videoQueries": [
+      "パタヤ 旅行 vlog",
+      "パタヤ 観光"
+    ],
+    "imageQueries": [
+      "Pattaya beach",
+      "Sanctuary of Truth Pattaya",
+      "Koh Larn"
+    ],
+    "basic": {
+      "area": "タイ東部（チョンブリー県）",
+      "access": "バンコクから車やバスで約2時間",
+      "stay": "1泊2日〜",
+      "transport": "市内は乗り合いのソンテウ（トラックの荷台を客席にした乗り物）や配車アプリ",
+      "season": "11〜2月",
+      "highlights": "サンクチュアリ・オブ・トゥルース、ラン島、パタヤビーチ、ノンヌーチ・トロピカル・ガーデン"
+    }
+  },
+  {
+    "id": "seville",
+    "name": "セビリア",
+    "nameEn": "Seville",
+    "country": "spain",
+    "videoQueries": [
+      "セビリア 旅行 vlog",
+      "セビリア 観光"
+    ],
+    "imageQueries": [
+      "Plaza de España Seville",
+      "Seville Cathedral",
+      "Metropol Parasol"
+    ],
+    "basic": {
+      "area": "スペイン南部（アンダルシア州）",
+      "access": "マドリードから高速鉄道で約2時間30分",
+      "stay": "2泊3日〜",
+      "transport": "旧市街は歩いて回れる。トラムや地下鉄もある",
+      "season": "3〜5月、10〜11月",
+      "highlights": "セビリア大聖堂とヒラルダの塔、アルカサル、スペイン広場、フラメンコ"
+    }
+  },
+  {
+    "id": "kotakinabalu",
+    "name": "コタキナバル",
+    "nameEn": "Kota Kinabalu",
+    "country": "malaysia",
+    "videoQueries": [
+      "コタキナバル 旅行 vlog",
+      "コタキナバル 観光"
+    ],
+    "imageQueries": [
+      "Kota Kinabalu",
+      "Mount Kinabalu",
+      "Tunku Abdul Rahman Park"
+    ],
+    "basic": {
+      "area": "マレーシア・ボルネオ島（サバ州）",
+      "access": "クアラルンプールから飛行機で約2時間30分。日本からの直行便は運航状況を確認",
+      "stay": "3泊4日〜",
+      "transport": "市内はタクシーや配車アプリ。島へはボート",
+      "season": "3〜9月",
+      "highlights": "トゥンク・アブドゥル・ラーマン公園の島々、夕日、キナバル山、ホタルとテングザルのツアー"
+    }
   }
 ]
