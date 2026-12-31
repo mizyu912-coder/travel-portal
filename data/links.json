@@ -115,7 +115,7 @@
   },
   "https://4travel.jp/travelogue/12065654": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "短期ハワイ旅行記 (ホノルル) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -123,7 +123,7 @@
   },
   "https://4travel.jp/travelogue/11344839": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "ハワイ・オアフ島11泊13日の旅 (ホノルル) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -138,7 +138,7 @@
   },
   "https://4travel.jp/travelogue/10809176": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "２０１０年５月 itallia新婚旅行 フィレンツェ (フィレンツェ) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -167,7 +167,7 @@
   },
   "https://4travel.jp/os_travelogue_list-city-seoul.html": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "ソウルに関する旅行記・ブログ【フォートラベル】|韓国|Seoul",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -196,7 +196,7 @@
   },
   "https://4travel.jp/travelogue/11922462": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "ベン・ロモンド サドルまでのハイキング（クイーンズタウン） (クイーンズタウン) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -260,7 +260,7 @@
   },
   "https://4travel.jp/travelogue/11634819": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "憧れのスイス ひとり旅 ① (スイス) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -268,7 +268,7 @@
   },
   "https://4travel.jp/travelogue/11912896": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "6月のスイス ～ アルプスの絶景めぐり 5 ゴルナーグラード (ツェルマット) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -283,7 +283,7 @@
   },
   "https://4travel.jp/travelogue/11216564": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "☆2回目の台湾旅行 2泊3日☆ (台北) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -298,7 +298,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-thailand-bangkok-67427/": {
     "ok": false,
-    "fails": 54,
+    "fails": 55,
     "title": "バンコク2泊3日モデルコース完全ガイド！必見の観光からグルメ体験まで | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -334,7 +334,7 @@
   },
   "https://4travel.jp/travelogue/10923271": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "初めてのイギリス、ロンドン巡り (ロンドン) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -370,7 +370,7 @@
   },
   "https://4travel.jp/os_travelogue_list-city-hoi_an.html": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "ホイアンに関する旅行記・ブログ【フォートラベル】|ベトナム|Hoi An",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -378,7 +378,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-thailand-bangkok-67249/": {
     "ok": false,
-    "fails": 53,
+    "fails": 54,
     "title": "バンコク3泊4日モデルコース｜遺跡巡りからグルメ、ショッピングまで | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -389,9 +389,7 @@
     "fails": 0,
     "title": "2日間で巡るバルセロナ：見どころ | spain.info",
     "site": "Spain.info",
-    "checkedAt": "2026-12-31",
-    "blocked": true,
-    "error": "HTTP 403"
+    "checkedAt": "2026-12-31"
   },
   "https://www.veltra.com/jp/guide/international/spot-international/81258/": {
     "ok": true,
@@ -521,7 +519,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-france-paris-67336/": {
     "ok": false,
-    "fails": 53,
+    "fails": 54,
     "title": "パリ観光モデルコース1日完全ガイド！王道コースやパリの暮らしを体験できるコースもご紹介 | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -690,7 +688,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/domestic-okinawa-ishigaki-13899/": {
     "ok": false,
-    "fails": 54,
+    "fails": 55,
     "title": "石垣島を2泊3日モデルコースで楽しもう！離島めぐりなどのおすすめ旅行プランをご紹介 | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -901,7 +899,7 @@
   },
   "https://4travel.jp/os_qa_each-29336.html": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "『初めてのクロアチア、モデルルートを教えて下さい。』snowdさんの観光に関する質問・掲示板【フォートラベル】| ザグレブ(Zagreb)",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -930,7 +928,7 @@
   },
   "https://guidetoiceland.is/ja/connect-with-locals/hiro/golden-circle": {
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "title": "ド定番観光スポットゴールデンサークル！ | Guide to Iceland",
     "site": "Guide to Iceland",
     "checkedAt": "2026-12-31",
@@ -938,7 +936,7 @@
   },
   "https://4travel.jp/travelogue/11478063": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "早春のベルゲンー北欧3ヵ国オスロ、ベルゲン、ストックホルム、ヘルシンキの旅②ー (ベルゲン) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -1065,7 +1063,7 @@
   },
   "https://www.veltra.com/jp/yokka/article/international-hawaii-67251/": {
     "ok": false,
-    "fails": 53,
+    "fails": 54,
     "title": "ハワイ3泊5日のおすすめモデルプラン｜楽しみ方が詰まった旅行6選 | 海外旅行、日本国内旅行のおすすめ情報 | ベルトラYOKKA | VELTRA",
     "site": "",
     "checkedAt": "2026-12-31",
@@ -1223,7 +1221,9 @@
     "fails": 0,
     "title": "世界遺産と大自然を満喫！レンタカーなしの奥日光1泊2日モデルコース",
     "site": "GOOD LUCK TRIP",
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2026-12-31",
+    "blocked": true,
+    "error": "HTTP 403"
   },
   "https://www.veltra.com/jp/guide/international/spot-international/87374/": {
     "ok": true,
@@ -1255,7 +1255,7 @@
   },
   "https://www.hankyu-travel.com/guide/slovenia/": {
     "ok": false,
-    "fails": 15,
+    "fails": 16,
     "title": "スロベニア観光におすすめの名所＆人気のスポットランキング｜阪急交通社",
     "site": "阪急交通社",
     "checkedAt": "2026-12-31",
@@ -1263,7 +1263,7 @@
   },
   "https://4travel.jp/travelogue/10941304": {
     "ok": false,
-    "fails": 2,
+    "fails": 3,
     "title": "スロベニア ブレッド湖＆リュブリャナ 9/14 (ブレッド湖周辺) - 旅行のクチコミサイト フォートラベル",
     "site": "旅行のクチコミサイト フォートラベル",
     "checkedAt": "2026-12-31",
@@ -1344,7 +1344,9 @@
     "fails": 0,
     "title": "東京からの日帰り旅行先に最適！横浜の旅行ガイド",
     "site": "GOOD LUCK TRIP",
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2026-12-31",
+    "blocked": true,
+    "error": "HTTP 403"
   },
   "https://www.travel.co.jp/guide/matome/2457/": {
     "ok": true,
@@ -1614,7 +1616,7 @@
   },
   "https://www.veltra.com/jp/guide/international/spot-international/80968/": {
     "ok": false,
-    "fails": 63,
+    "fails": 64,
     "title": "スリランカ観光モデルコース｜4日間で巡る歴史と自然、美しい風景を堪能する旅 | VELTRA旅行ガイド",
     "site": "VELTRA旅行ガイド",
     "checkedAt": "2026-12-31",
@@ -1810,7 +1812,7 @@
     "checkedAt": "2026-12-31"
   },
   "https://www.arukikata.co.jp/area/mu/": {
-    "fails": 69,
+    "fails": 70,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-31"
@@ -1858,7 +1860,7 @@
     "checkedAt": "2026-12-31"
   },
   "https://www.arukikata.co.jp/area/pr/": {
-    "fails": 69,
+    "fails": 70,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-31"
@@ -1871,7 +1873,7 @@
     "checkedAt": "2026-12-31"
   },
   "https://www.arukikata.co.jp/area/sm/": {
-    "fails": 69,
+    "fails": 70,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-31"
@@ -1884,7 +1886,7 @@
     "checkedAt": "2026-12-31"
   },
   "https://www.arukikata.co.jp/area/sc/": {
-    "fails": 69,
+    "fails": 70,
     "ok": false,
     "error": "HTTP 404",
     "checkedAt": "2026-12-31"

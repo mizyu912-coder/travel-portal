@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "file": "File:Plaza de España, Seville 4.jpg",
+    "width": 5000,
+    "height": 3333,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Plaza_de_Espa%C3%B1a%2C_Seville_4.jpg/1920px-Plaza_de_Espa%C3%B1a%2C_Seville_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a,_Seville_4.jpg",
+    "artist": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Plaza de España, Seville.",
+    "query": "Plaza de España Seville",
+    "addedAt": "2026-12-31",
+    "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Plaza_de_Espa%C3%B1a%2C_Seville_4.jpg/500px-Plaza_de_Espa%C3%B1a%2C_Seville_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Plaza_de_Espa%C3%B1a%2C_Seville_4.jpg/1280px-Plaza_de_Espa%C3%B1a%2C_Seville_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "file": "File:Sevilla - Metropol Parasol & Iglesia de la Anunciación.jpg",
+    "width": 5759,
+    "height": 3842,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg/1920px-Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg",
+    "artist": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Seville (Andalusia, Spain) - View of Iglesia de la Anunciación from under Metropol Parasol",
+    "query": "Metropol Parasol",
+    "addedAt": "2026-12-31",
+    "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg/500px-Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "large": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg/1280px-Sevilla_-_Metropol_Parasol_%26_Iglesia_de_la_Anunciaci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+]
